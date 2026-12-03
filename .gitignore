@@ -1,0 +1,104 @@
+# I used Chat-GPT to create this for me with the following prompt: "I need you to write the contents of a simple base .gitignore file for me. I will copy and paste what you provide to the .gitignore here in the chat. My project is a Quarto website and I’m using either or both Python and R in my work. Please generate a sensible .gitignore for a project of this type for me. Be sure to exclude system and artifact files for both MacOS and Windows. Have it ignore files that are remnants or artifacts of Python, R, Quarto, IDEs, Jupyter Lab, Jupyter Notebooks, and related."
+
+
+# ==============================
+# Quarto
+# ==============================
+.quarto/
+_site/
+_freeze/
+
+# ==============================
+# R
+# ==============================
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Ruserdata
+*.Rhistory
+*.RData
+*.Ruserdata
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+venv/
+.venv/
+env/
+ENV/
+
+# ==============================
+# Jupyter Notebook / JupyterLab
+# ==============================
+.ipynb_checkpoints/
+.jupyter_cache/
+
+# ==============================
+# macOS
+# ==============================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+.VolumeIcon.icns
+
+# ==============================
+# Windows
+# ==============================
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ==============================
+# IDEs and editors
+# ==============================
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+*.swp
+*.swo
+*~
+
+# ==============================
+# Logs and temporary files
+# ==============================
+*.log
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+*.cache
+
+# ==============================
+# Environment variables / secrets
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Miscellaneous
+# ==============================
+*.pid
+*.seed
